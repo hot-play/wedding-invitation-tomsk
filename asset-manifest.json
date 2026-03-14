@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/wedding-invitation-tomsk/static/css/main.745e17a2.css",
+    "main.js": "/wedding-invitation-tomsk/static/js/main.1c75d2b2.js",
+    "static/media/main.png": "/wedding-invitation-tomsk/static/media/main.70389069955eb94980d2.png",
+    "static/media/photo2.png": "/wedding-invitation-tomsk/static/media/photo2.5c93a88435634aa993f4.png",
+    "static/media/heart.png": "/wedding-invitation-tomsk/static/media/heart.2cc5cf920c4988370726.png",
+    "index.html": "/wedding-invitation-tomsk/index.html",
+    "main.745e17a2.css.map": "/wedding-invitation-tomsk/static/css/main.745e17a2.css.map",
+    "main.1c75d2b2.js.map": "/wedding-invitation-tomsk/static/js/main.1c75d2b2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.745e17a2.css",
+    "static/js/main.1c75d2b2.js"
+  ]
+}
